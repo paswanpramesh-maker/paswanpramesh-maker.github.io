@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.paswanpramesh_maker.treeregister",
+      "sha256_cert_fingerprints": [
+        "E6:18:68:85:B2:24:DC:43:FC:6C:FB:24:A0:EC:99:2E:4E:91:2D:9B:D0:32:90:96:90:47:96:22:24:A1:F2:C7"
+      ]
+    }
+  }
+]
